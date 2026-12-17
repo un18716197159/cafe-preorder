@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopp & Kanel order ahead</title>
+<meta name="claude:search" content="A ready-made order-ahead website for a coffee shop. Customers browse the menu, choose size and extras, add to a cart, pick a pickup time and place the order, then watch it go from received to ready and collect loyalty stamps. Sunny yellow and espresso brown with round chunky lettering, like a café ordering app or click and collect menu.">
+<meta name="description" content="Order your coffee ahead and skip the queue.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ffd23f'/%3E%3Cpath d='M8 12h14v6a7 7 0 0 1-14 0z' fill='%232b1d14'/%3E%3Cpath d='M22 14h2a3 3 0 0 1 0 6h-2' stroke='%232b1d14' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#top">Kopp <span>&amp;</span> Kanel</a>
+  <span class="open" id="open"></span>
+  <button class="cart-btn" type="button" id="cart-open" aria-label="Open cart">Cart <b id="count">0</b></button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div>
+      <h1>Skip the queue.<br>Grab your coffee.</h1>
+      <p class="sub">Order on your phone on the way, pay at pickup, and your cup is waiting on the counter with your name on it.</p>
+      <div class="stamps" id="stamps" aria-label="Loyalty card"></div>
+      <p class="demo">Demo site with sample menu. Built by Nazar Naumov.</p>
+    </div>
+    <svg class="art" viewBox="0 0 400 360" aria-hidden="true">
+      <ellipse cx="200" cy="330" rx="150" ry="18" fill="#2b1d1433"/>
+      <path d="M90 150h200l-18 150a30 30 0 0 1-30 26H138a30 30 0 0 1-30-26z" fill="#fff" stroke="#2b1d14" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M286 180h24a38 38 0 0 1 0 76h-36" fill="none" stroke="#2b1d14" stroke-width="16" stroke-linecap="round"/>
+      <rect x="100" y="200" width="180" height="54" fill="#ff5a36"/>
+      <text x="190" y="237" text-anchor="middle" font-family="Bagel Fat One, sans-serif" font-size="26" fill="#fff">KOPP</text>
+      <ellipse cx="190" cy="150" rx="100" ry="16" fill="#2b1d14"/>
+      <path class="steam" d="M150 120c-14-20 14-30 0-50M190 120c-14-20 14-30 0-50M230 120c-14-20 14-30 0-50" fill="none" stroke="#2b1d14" stroke-width="8" stroke-linecap="round"/>
+      <g transform="translate(300 270) rotate(-12)"><path d="M-40 10c0-30 80-30 80 0 0 14-80 14-80 0z" fill="#e0a458" stroke="#2b1d14" stroke-width="6"/><path d="M-20 0c10-8 30-8 40 0" stroke="#2b1d14" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+    </svg>
+  </section>
+
+  <section class="shop" id="menu">
+    <div class="menu-col">
+      <div class="tabs" id="tabs" role="tablist" aria-label="Menu"></div>
+      <div class="items" id="items"></div>
+    </div>
+
+    <aside class="cart" id="cart" aria-label="Your order">
+      <div class="cart-head"><h2>Your order</h2><button class="x" type="button" id="cart-close" aria-label="Close cart">×</button></div>
+      <div id="cart-body"></div>
+    </aside>
+  </section>
+
+  <section class="band info">
+    <div class="wrap three">
+      <div><h3>Order</h3><p>Pick drinks and food, choose size and extras.</p></div>
+      <div><h3>Pick a time</h3><p>As soon as possible, or later today.</p></div>
+      <div><h3>Collect</h3><p>Your name is on the cup. Pay at the counter.</p></div>
+    </div>
+  </section>
+
+  <section class="band visit">
+    <div class="wrap">
+      <h2 id="addr"></h2>
+      <p id="hours"></p>
+    </div>
+  </section>
+</main>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+    <button class="x" type="button" id="sheet-close" aria-label="Close">×</button>
+    <div id="sheet-body"></div>
+  </div>
+</div>
+
+<footer class="foot"><span>© 2026 Kopp &amp; Kanel. Demo project.</span><span>Design and code: Nazar Naumov</span></footer>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
