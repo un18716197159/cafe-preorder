@@ -1,4 +1,4 @@
-# Kopp & Kanel: order-ahead website for a café
+# Kopp & Kanel: order-ahead website for a cafe
 
 Customers order coffee and food on their phone, choose a pickup time and collect it without queuing. Includes a digital loyalty card. Plain HTML, CSS and JavaScript, so it runs on any web host.
 
